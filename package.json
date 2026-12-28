@@ -22,6 +22,6 @@
     "grunt-autoprefixer": "~1.0.1",
     "grunt-sass": "~0.14.0",
     "node-sass": "~0.9.3",
-    "grunt": "~0.4.0"
+    "grunt": "~1.6.3"
   }
 }
